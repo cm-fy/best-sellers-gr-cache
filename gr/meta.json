@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-11-30T11:17:59.199931Z",
+  "fetched_at": "2026-12-07T11:11:43.009295Z",
   "year": 2026,
-  "month": 11,
+  "month": 12,
   "lists": [
     {
       "slug": "most_read",
@@ -27,7 +27,7 @@
     {
       "slug": "popular_month",
       "label": "Popular This Month",
-      "url": "https://www.goodreads.com/book/popular_by_date/2026/11",
+      "url": "https://www.goodreads.com/book/popular_by_date/2026/12",
       "book_count": 15,
       "status": "ok"
     },
